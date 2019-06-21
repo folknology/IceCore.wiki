@@ -1,6 +1,6 @@
-BlackIce II Getting started
+IceCore Getting started
 ===========================
-![BlackIce-II](https://github.com/mystorm-org/BlackIce-II/wiki/assets/BlackIce-top-marked.jpg)
+![IceCore](![IceCore Module](https://github.com/folknology/IceCore/blob/master/cad/IceCore.jpg))
 
 Make sure you plug your usb cable into USB1 before using this guide.
 
