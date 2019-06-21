@@ -1,6 +1,6 @@
 IceCore Getting started
 ===========================
-![IceCore](![IceCore Module](https://github.com/folknology/IceCore/blob/master/cad/IceCore.jpg))
+![IceCore](https://github.com/folknology/IceCore/blob/master/cad/IceCore.jpg)
 
 Make sure you plug your usb cable into USB1 before using this guide.
 
