@@ -1,3 +1,3 @@
 Welcome to the IceCore wiki!
 
-Getting Started
+[Getting Started](IceCore-Getting-Started)
