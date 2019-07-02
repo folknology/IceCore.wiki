@@ -2,7 +2,7 @@ IceCore Getting started
 ===========================
 ![IceCore](https://github.com/folknology/IceCore/blob/master/cad/IceCore.jpg)
 
-Make sure you plug your usb cable into PRG USB connector nearest the corner before using this guide.
+Make sure you plug your usb cable into PRG USB connector nearest the corner before using this guide. Make sure you do not press any buttons when poweringup/plugging in as this may place the board in DFU mode.
 
 Installation prerequisites for Linux
 ------------------------------------
