@@ -137,16 +137,18 @@ Then to download all the apio packages
 
 
 
-Cloning the tutorial code from GitHub
+Cloning the example code from GitHub
 -------------------------------------
 
-You will want to access four repositories:
+You will want to access IceCore repository:
 
 **The MyStorm tutorial**
 
   ```sh
-  git clone https://github.com/mystorm-org/BlackIce-II.git
+  git clone https://github.com/folknology/IceCore.git
   ```
+
+or just download [files manually](https://github.com/folknology/IceCore/tree/master/Examples) if you prefer
 
 Your first design (Mac/Linux)
 -----------------------------
@@ -156,7 +158,7 @@ simplest of these to drive the red LED on the board.  First change into the
 directory with the completed examples
 
   ```sh
-  cd BlackIce-II/examples/blink
+  cd IceCore/Examples/blink
   ```
 
 Then ``make`` the Blink example
@@ -172,7 +174,7 @@ Your first design (Windows)
 From ``cheat_sheet``, change to the ``blink`` directory
 
   ```sh
-  cd BlackIce-II\examples\blink
+  cd IceCore\Examples\blink
   ```
 
 Then synthesize the Blink example with ``apio``
@@ -206,7 +208,7 @@ Then in another new programming terminal:
   ```
 You should see something like this in the first terminal : 
   ```sh
-  <Iceboot 0.4> Config done
+  <Iceboot 0.5xx> Config done
   Waiting for USB serial
   ```
 
@@ -237,14 +239,11 @@ Then in another programming terminal:
   ```
 You should see something like this in the first terminal : 
   ```sh
-  <Iceboot 0.4> Config done
+  <Iceboot 0.5xx> Config done
   Waiting for USB serial
   ```
 You may need to use a different device for ``SERIAL`` depending on your
 machine.
-
-If you are also using the second USB connector for debugging with the FPGA:
-**MacOS** - Beware that if you have an earlier version of the CH340 driver you may get a [kernel panic](https://tzapu.com/ch340-ch341-serial-adapters-macos-sierra/) restart try updating to a [newer](https://blog.sengotta.net/signed-mac-os-driver-for-winchiphead-ch340-serial-bridge/)
 
 Uploading your design (Windows) (1)
 -----------------------------------
