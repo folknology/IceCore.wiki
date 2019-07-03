@@ -1,7 +1,7 @@
 # How to Update IceCore firmware
 To update the firmware on the STM32 µC we need to place it into DFU mode. To do this simply hold the Mode button down when you power it up or plug it into USB.
 
-You can now update the STM32 using a DFU tool such as DFU-Util
+You can now update the STM32 using a DFU tool such as [DFU-Util](https://github.com/mystorm-org/dfu-util)
 
 You can see the board in DFU mode by issuing `lsusb`
 you will see something like the following listed:
