@@ -11,3 +11,5 @@ you will see something like the following listed:
 To upload the firmware (IceBoot.raw)
 
 `dfu-util -s 0x08000000:leave -a 0 -D IceBoot.raw -t 1024`
+
+For Windows ST have a [DfusSE USB](https://www.st.com/en/development-tools/stsw-stm32080.html) programming tool
