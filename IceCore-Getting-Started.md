@@ -105,8 +105,7 @@ Installation guide for Windows
 ------------------------------
 
 The following steps are for installing software on windows 10
-and cover the installation of APIO, required to compile programs for
-the myStorm board.
+and cover the installation of APIO, required to synsthesize verilog for the myStorm board.
 
 **Downloading and installing Python**
 
