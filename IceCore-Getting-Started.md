@@ -254,7 +254,6 @@ issue the following cmd to upload your Ice40 binary image to BlackIce Mx over se
 
   ```
   copy chip.bin /b COM3 /b
-
   ```
  
 changing COM3 for your COM port.
