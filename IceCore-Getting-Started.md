@@ -244,8 +244,14 @@ You should see something like this in the first terminal :
 You may need to use a different device for ``SERIAL`` depending on your
 machine.
 
-Uploading your design (Windows) (1)
------------------------------------
+Uploading your design (Windows)
+-------------------------------
+
+If you have setup the board in APIO (`apio boards --list`) to the latest BlackIce it shows : 
+
+  ```
+ apio upload
+  ```
 
 Make sure you know which COM port you device is connected to by checking under
 ```Ports (COM & LPT)``` in Device Manager. If in doubt unplug and plug in the
