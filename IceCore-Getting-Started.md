@@ -251,7 +251,9 @@ Make sure you know which COM port you device is connected to by checking under
 ```Ports (COM & LPT)``` in Device Manager. If in doubt unplug and plug in the
 device to make sure.
 issue the following cmd to upload your Ice40 binary image to BlackIce Mx over serial :
-  ```copy chip.bin /b COM3 /b``` 
+
+  ```copy chip.bin /b COM3 /b```
+ 
 changing COM3 for your COM port.
 
 **Note.** If you experience very slow download rates, unplug the device from
