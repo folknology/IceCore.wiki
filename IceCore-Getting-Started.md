@@ -24,16 +24,17 @@ Arachne-PNR and yosys tools later.
 **For Debian-based distributions, use the following command:**
 
   ```sh
-  sudo apt-get install build-essential clang bison flex libreadline-dev gawk tcl-dev libffi-dev git mercurial graphviz xdot pkg-config python python3 libftdi-dev vim htop screen iverilog
+  sudo apt-get install build-essential clang bison flex libreadline-dev gawk tcl-dev libffi-dev git mercurial graphviz xdot pkg-config python python3 libftdi-dev qt5-default python3-dev libboost-all-dev cmake
   ```
 
 **For Fedora-based distributions, use the following command:**
 
   ```sh
-  nf install @development-tools clang bison flex readline-devel
-  gawk tcl-devel libffi-devel git mercurial graphviz python-xdot
-  pkgconfig python python3 libftdi-devel vim htop screen iverilog
-  ```
+  sudo dnf install make automake gcc gcc-c++ kernel-devel clang bison
+  flex readline-devel gawk tcl-devel libffi-devel git mercurial
+  graphviz python-xdot pkgconfig python python3 libftdi-devel
+  qt5-devel python3-devel boost-devel boost-python3-devel
+  ```            
 
 **Note** that the tools work fine on RaspberryPi.
 
