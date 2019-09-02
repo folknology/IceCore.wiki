@@ -90,6 +90,16 @@ Starting in the same directory:
   sudo make install
   ```
 
+**Optional Installing [NextPNR](https://github.com/YosysHQ/nextpnr) place&route tool, Arachne-PNR replacement**
+
+  ```sh
+  git clone https://github.com/YosysHQ/nextpnr nextpnr
+  cd nextpnr
+  cmake -DARCH=ice40 -DCMAKE_INSTALL_PREFIX=/usr/local .
+  make -j$(nproc)
+  sudo make install
+  ```
+
 **Downloading and installing Yosys**
 
 Starting in the same directory:
@@ -105,7 +115,7 @@ Installation guide for Windows
 ------------------------------
 
 The following steps are for installing software on windows 10
-and cover the installation of APIO, required to synsthesize verilog for the myStorm board.
+and cover the installation of APIO, required to synsthesize Verilog for the myStorm board.
 
 **Downloading and installing Python**
 
@@ -195,7 +205,7 @@ In first monitor terminal:
   sudo bash
   usermod -a -G tty yourUserName
   usermod -a -G dialout yourUserName
-  stty -F /dev/ttyACM0 raw
+  stty -F /dev/ttyACM0 raw -echo
   cat /dev/ttyACM0
   ```
 _The usermod changes allow your user name to access /dev/ACM0 without root later, however, this will only work when logging into a new terminal_
@@ -214,7 +224,7 @@ You should see something like this in the first terminal :
 By leaving the first terminal open and using the 2nd to cat your bitfile you get to see the response. If you unplug the BlackIce-II (or close terminals, always close them before unplugging!) you will need to reissue:
 
   ```sh
-  stty -F /dev/ttyACM0 raw
+  stty -F /dev/ttyACM0 raw -echo
   cat /dev/ttyACM0
   ```
 For your monitor terminal and in 2nd working terminal:
