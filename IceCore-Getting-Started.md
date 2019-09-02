@@ -124,8 +124,8 @@ and cover the installation of APIO, required to synsthesize Verilog for the mySt
 
 From the official python website download and install [**Python > 3.5**](https://www.python.org/downloads/)
 
-Then add to your path. With the default install locations open a command
-line and type:
+Then optionally add python to your path. With the default install locations open a command
+line and type below replacing 35 (V3.5) with your version, the python installer may offer you path edition:
 
   ```sh
   set PATH=%PATH%;C:\Python35;C:\Python35\Lib;C:\Python35\DLLs;C:\Python35\Scripts
