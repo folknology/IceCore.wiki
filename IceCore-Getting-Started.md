@@ -128,7 +128,7 @@ Then add to your path. With the default install locations open a command
 line and type:
 
   ```sh
-  set PATH=%PATH%;C:\Python3;C:\Python35\Lib;C:\Python35\DLLs;C:\Python35\Scripts
+  set PATH=%PATH%;C:\Python35;C:\Python35\Lib;C:\Python35\DLLs;C:\Python35\Scripts
   ```
 
 **Downloading and installing [APIO](https://apiodoc.readthedocs.io/en/stable/index.html)**
