@@ -109,13 +109,13 @@ and cover the installation of APIO, required to synsthesize verilog for the mySt
 
 **Downloading and installing Python**
 
-From the official python website download and install [**Python 3**](https://www.python.org/download/releases/3.0/)
+From the official python website download and install [**Python > 3.5**](https://www.python.org/downloads/)
 
 Then add to your path. With the default install locations open a command
 line and type:
 
   ```sh
-  set PATH=%PATH%;C:\Python3;C:\Python27\Lib;C:\Python27\DLLs;C:\Python27\Scripts
+  set PATH=%PATH%;C:\Python3;C:\Python35\Lib;C:\Python35\DLLs;C:\Python35\Scripts
   ```
 
 **Downloading and installing APIO**
@@ -125,7 +125,7 @@ _Also refer to [BlackIce Apio changes](https://forum.mystorm.uk/t/testing-the-bl
 In a command line:
 
   ```sh
-  pip install -U apio==0.3.0rc1
+  pip install -U apio
   ```
 
 Then to download all the apio packages
@@ -134,7 +134,7 @@ Then to download all the apio packages
  apio install -a
  ```
 
-
+Also refer to [Setting up an APIO project](https://apiodoc.readthedocs.io/en/stable/source/quick_start.html#create-a-project) 
 
 Cloning the example code from GitHub
 -------------------------------------
