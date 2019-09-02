@@ -92,6 +92,8 @@ Starting in the same directory:
 
 **Optional Installing [NextPNR](https://github.com/YosysHQ/nextpnr) place&route tool, Arachne-PNR replacement**
 
+Starting in the same directory:
+
   ```sh
   git clone https://github.com/YosysHQ/nextpnr nextpnr
   cd nextpnr
