@@ -69,7 +69,7 @@ Arachne-PNR and yosys tools later.
 Installation of IceStorm for linux and macOS
 --------------------------------------------
 
-**Downloading and installing IceStorm**
+**Downloading and installing [IceStorm](http://www.clifford.at/icestorm/)**
 
 Starting in an empty directory:
 
@@ -80,7 +80,7 @@ Starting in an empty directory:
   sudo make install
   ```
 
-**Downloading and installing arachne-pnr**
+**Downloading and installing [Arachne-pnr](https://github.com/cseed/arachne-pnr)**
 
 Starting in the same directory:
 
@@ -103,7 +103,7 @@ Starting in the same directory:
   sudo make install
   ```
 
-**Downloading and installing Yosys**
+**Downloading and installing [Yosys](http://www.clifford.at/yosys/)**
 
 Starting in the same directory:
 
