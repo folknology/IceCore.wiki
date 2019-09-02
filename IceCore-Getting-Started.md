@@ -131,7 +131,7 @@ line and type:
   set PATH=%PATH%;C:\Python3;C:\Python35\Lib;C:\Python35\DLLs;C:\Python35\Scripts
   ```
 
-**Downloading and installing APIO**
+**Downloading and installing [APIO](https://apiodoc.readthedocs.io/en/stable/index.html)**
 
 _Also refer to [BlackIce Apio changes](https://forum.mystorm.uk/t/testing-the-blackice-with-apio/339)_
 
