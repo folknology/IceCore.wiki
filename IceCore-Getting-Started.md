@@ -279,3 +279,8 @@ changing COM3 for your COM port.
 
 **Note.** If you experience very slow download rates, unplug the device from
 your computer.  Then plug it in again and re-check all settings above.
+
+
+**WSL Note**
+
+It is now possible to use WSL on Windows 10, if you enable this and install Ubuntu for WSL you can then more or less follow the linux build and install instructions. The caveat is that the serial device will be ```/dev/ttySx``` where 'x' is the com port number where BlackIce Mx appears when plugged in (look at the device manager>ports) i.e. if it appears on 'com3' then use '/dev/ttyS3'. This way you get all of the benefits of Linux commandline build along with the tools..
