@@ -277,7 +277,7 @@ issue the following cmd to upload your Ice40 binary image to BlackIce Mx over se
  
 changing COM3 for your COM port.
 
-**Note.** If you experience very slow download rates, unplug the device from
+**Slow Coms Note.** If you experience very slow download rates, unplug the device from
 your computer.  Then plug it in again and re-check all settings above.
 
 
