@@ -24,7 +24,7 @@ Arachne-PNR and yosys tools later.
 **For Debian-based distributions, use the following command:**
 
   ```sh
-  sudo apt-get install build-essential clang bison flex libreadline-dev gawk tcl-dev libffi-dev git mercurial graphviz xdot pkg-config python python3 libftdi-dev qt5-default python3-dev libboost-all-dev cmake
+  sudo apt-get install build-essential clang bison flex libreadline-dev gawk tcl-dev libffi-dev git mercurial graphviz xdot pkg-config python python3 libftdi-dev qt5-default python3-dev libboost-all-dev cmake libeigen3-dev 
   ```
 
 **For Fedora-based distributions, use the following command:**
