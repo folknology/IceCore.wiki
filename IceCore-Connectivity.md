@@ -84,3 +84,5 @@ The Raspberry Pi header, also referred to as COM/DBG has the following connectio
 - The I2C SDA and SCL pins described above, which can also be used for a CAN bus
 
 The JTAG pins (TDI, TDI, TMS, TCK) are not currently used, and the DONE pin in the schematic does not appear to be connected.
+
+Original source from @lawrie (https://github.com/lawrie) on  [myStorm Forum](https://forum.mystorm.uk/t/icecore-connections/747/1)
