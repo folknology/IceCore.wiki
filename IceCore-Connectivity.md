@@ -85,4 +85,4 @@ The Raspberry Pi header, also referred to as COM/DBG has the following connectio
 
 The JTAG pins (TDI, TDI, TMS, TCK) are not currently used, and the DONE pin in the schematic does not appear to be connected.
 
-Original source from @lawrie (https://github.com/lawrie) on  [myStorm Forum](https://forum.mystorm.uk/t/icecore-connections/747/1)
+Original source from [@lawrie](https://github.com/lawrie) on  [myStorm Forum](https://forum.mystorm.uk/t/icecore-connections/747/1)
